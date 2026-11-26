@@ -32,6 +32,12 @@ sections:
     title_en: "Simulation Environments & Platforms"
     title_zh: "仿真环境与平台"
     papers:
+      - title: "FLASH: Fast Learning via GPU-Accelerated Simulation for High-Fidelity Deformable Manipulation in Minutes"
+        url: "https://arxiv.org/abs/2604.17513"
+        tags: [paper, tool]
+        desc_en: "GPU-native contact-rich deformable manipulation simulator with a parallel solver designed for scalable robot learning."
+        desc_zh: "面向柔性物体接触操作的 GPU 原生仿真框架，采用并行求解器支持可扩展机器人学习。"
+
       - title: "RFUniverse: A Multiphysics Simulation Platform for Embodied AI"
         url: "https://arxiv.org/abs/2202.00199"
         submitted: "2022-02-01"
@@ -177,6 +183,30 @@ sections:
     title_en: "Deformable Object Manipulation Methods"
     title_zh: "柔性物体操作方法"
     papers:
+      - title: "Learning Visible Connectivity Dynamics for Cloth Smoothing"
+        url: "https://arxiv.org/abs/2105.10389"
+        tags: [paper]
+        desc_en: "Learns particle dynamics over inferred visible cloth connectivity to plan cloth smoothing from partial observations."
+        desc_zh: "从部分观测推断布料可见连接关系并学习粒子动力学，用于规划布料展平。"
+
+      - title: "Learning Fabric Manipulation in the Real World with Human Videos"
+        url: "https://arxiv.org/abs/2211.02832"
+        tags: [paper]
+        desc_en: "Learns a real-robot fabric folding policy from a small number of human video demonstrations."
+        desc_zh: "从少量人类视频示范学习布料折叠策略，并在真实机器人上执行。"
+
+      - title: "Dynamic Cloth Manipulation Considering Variable Stiffness and Material Change Using Deep Predictive Model with Parametric Bias"
+        url: "https://arxiv.org/abs/2409.15635"
+        tags: [paper]
+        desc_en: "Uses a predictive model with parametric bias and variable-stiffness control for dynamic cloth manipulation across materials."
+        desc_zh: "结合参数偏置预测模型和可变刚度控制，研究不同材料下的动态布料操作。"
+
+      - title: "Robot Deformable Object Manipulation via NMPC-generated Demonstrations in Deep Reinforcement Learning"
+        url: "https://arxiv.org/abs/2502.11375"
+        tags: [paper]
+        desc_en: "Uses nonlinear model predictive control to generate demonstrations for reinforcement learning of deformable-object manipulation."
+        desc_zh: "用非线性模型预测控制生成示范，辅助柔性物体操作的强化学习。"
+
       - title: "GarmentTracking: Category-Level Garment Pose Tracking"
         url: "https://arxiv.org/abs/2303.13913"
         submitted: "2023-03-24"
@@ -350,6 +380,12 @@ sections:
     title_en: "Sim-to-Real Transfer"
     title_zh: "Sim-to-Real 迁移"
     papers:
+      - title: "Learning Visual Feedback Control for Dynamic Cloth Folding"
+        url: "https://arxiv.org/abs/2109.04771"
+        tags: [paper]
+        desc_en: "Trains visual-feedback folding policies with material randomization in simulation and evaluates transfer to real cloth manipulation."
+        desc_zh: "在仿真中结合材料随机化训练视觉反馈折叠策略，并评估向真实布料操作的迁移。"
+
       - title: "SimWeaver: Zero-Shot RGB Sim-to-Real for Deformable Manipulation"
         url: "https://arxiv.org/abs/2606.15338"
         submitted: "2026-06-13"
@@ -394,6 +430,30 @@ sections:
     title_en: "Benchmarks & Evaluation"
     title_zh: "基准测试与评估"
     papers:
+      - title: "ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding"
+        url: "https://arxiv.org/abs/2611.01190"
+        tags: [paper, benchmark]
+        desc_en: "Simulation platform that generates and filters adaptive garment manipulation trajectories and evaluates closed-loop policies."
+        desc_zh: "仿真平台生成并筛选自适应衣物操作轨迹，评测双臂展平和折叠策略。"
+
+      - title: "DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics"
+        url: "https://arxiv.org/abs/2606.04206"
+        tags: [paper, benchmark, tool]
+        desc_en: "Differentiable simulation and benchmark for manipulating deformable linear objects with varied material properties."
+        desc_zh: "面向不同材料属性的绳索等可变形线性物体操作，提供可微仿真和基准。"
+
+      - title: "GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models"
+        url: "https://arxiv.org/abs/2608.05948"
+        tags: [paper, benchmark]
+        desc_en: "Measurement-grounded benchmark comparing physical fidelity of simulators and video world models across rigid and deformable tasks."
+        desc_zh: "以真实测量为依据，评估仿真器和视频世界模型在刚体及柔性任务中的物理保真度。"
+
+      - title: "Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation"
+        url: "https://arxiv.org/abs/2409.18297"
+        tags: [paper, dataset, benchmark]
+        desc_en: "Multimodal human and robot garment demonstrations with benchmarks for grasp-point prediction and subtask decomposition."
+        desc_zh: "包含人类和机器人衣物操作示范的多模态数据集，提供抓取点预测与子任务分解基准。"
+
       - title: "DaXBench: Benchmarking Deformable Object Manipulation with Differentiable Physics"
         url: "https://arxiv.org/abs/2210.13066"
         submitted: "2022-10-24"
@@ -539,6 +599,12 @@ sections:
     title_en: "Foundational Simulation Techniques"
     title_zh: "基础仿真技术"
     papers:
+      - title: "Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids"
+        url: "https://arxiv.org/abs/1810.01566"
+        tags: [paper]
+        desc_en: "Learns particle-based dynamics models for control across rigid, deformable, and fluid materials."
+        desc_zh: "学习粒子动力学模型，用于刚体、柔性物体和流体等多种材料的操作控制。"
+
       - title: "AgentFEM Morph Lab"
         url: "https://lab.haoming-luo.com/morph/"
         tags: [tool]
@@ -618,6 +684,12 @@ sections:
     title_en: "Surveys & Reading Guides"
     title_zh: "综述与阅读指南"
     papers:
+      - title: "Deformable and Fragile Object Manipulation: A Review and Prospect"
+        url: "https://www.preprints.org/manuscript/202508.0254/v1"
+        tags: [paper]
+        desc_en: "Reviews deformable-object manipulation with emphasis on sensing, control, and constraints for fragile objects."
+        desc_zh: "综述柔性物体操作，重点讨论易损物体的感知、控制与约束。"
+
       - title: "A Survey on Robotic Manipulation of Deformable Objects: Recent Advances, Open Challenges and New Frontiers"
         url: "https://arxiv.org/abs/2312.10419"
         submitted: "2023-12-16"

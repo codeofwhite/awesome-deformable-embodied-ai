@@ -28,6 +28,7 @@
 
 ## 仿真环境与平台
 
+- [FLASH: Fast Learning via GPU-Accelerated Simulation for High-Fidelity Deformable Manipulation in Minutes](https://arxiv.org/abs/2604.17513) - 面向柔性物体接触操作的 GPU 原生仿真框架，采用并行求解器支持可扩展机器人学习。 📄 🔧
 - **2022-02-01** · [RFUniverse: A Multiphysics Simulation Platform for Embodied AI](https://arxiv.org/abs/2202.00199) · `arXiv:2202.00199` - 面向家务机器人学习的多物理环境，覆盖柔性体交互、流体、气流与热传递。 📄 🔧
 - **2020-03-19** · [SAPIEN: A SimulAted Part-based Interactive ENvironment](https://arxiv.org/abs/2003.08515) · `arXiv:2003.08515` - 基于 PhysX 的交互式仿真环境，擅长铰链体与可变形体仿真，具身智能研究广泛使用。 📄 🔧 ⭐
 - [Genesis World](https://genesis-world.readthedocs.io/) - 多物理仿真平台，覆盖刚体、柔体、流体等，⭐ 29k+ GitHub stars。 🔧 ⭐
@@ -51,6 +52,10 @@
 
 ## 柔性物体操作方法
 
+- [Learning Visible Connectivity Dynamics for Cloth Smoothing](https://arxiv.org/abs/2105.10389) - 从部分观测推断布料可见连接关系并学习粒子动力学，用于规划布料展平。 📄
+- [Learning Fabric Manipulation in the Real World with Human Videos](https://arxiv.org/abs/2211.02832) - 从少量人类视频示范学习布料折叠策略，并在真实机器人上执行。 📄
+- [Dynamic Cloth Manipulation Considering Variable Stiffness and Material Change Using Deep Predictive Model with Parametric Bias](https://arxiv.org/abs/2409.15635) - 结合参数偏置预测模型和可变刚度控制，研究不同材料下的动态布料操作。 📄
+- [Robot Deformable Object Manipulation via NMPC-generated Demonstrations in Deep Reinforcement Learning](https://arxiv.org/abs/2502.11375) - 用非线性模型预测控制生成示范，辅助柔性物体操作的强化学习。 📄
 - **2023-03-24** · [GarmentTracking: Category-Level Garment Pose Tracking](https://arxiv.org/abs/2303.13913) · `arXiv:2303.13913` - 基于点云序列在线跟踪类别级服装姿态，并提供仿真折叠数据集。 📄 📊
 - **2025-01-27** · [BiFold: Bimanual Cloth Folding with Language Guidance](https://arxiv.org/abs/2501.16458) · `arXiv:2501.16458` - 利用视觉语言模型和标注折叠数据集，实现语言条件下的双臂布料折叠。 📄 📊
 - **2021-04-07** · [Demonstrating Cloth Folding to Robots: Design and Evaluation of a 2D and a 3D User Interface](https://arxiv.org/abs/2104.02968) · `arXiv:2104.02968` - 对比二维和增强现实界面，通过仿真预览收集布料折叠示范。 📄
@@ -75,6 +80,7 @@
 
 ## Sim-to-Real 迁移
 
+- [Learning Visual Feedback Control for Dynamic Cloth Folding](https://arxiv.org/abs/2109.04771) - 在仿真中结合材料随机化训练视觉反馈折叠策略，并评估向真实布料操作的迁移。 📄
 - **2026-06-13** · [SimWeaver: Zero-Shot RGB Sim-to-Real for Deformable Manipulation](https://arxiv.org/abs/2606.15338) · `arXiv:2606.15338` - 结合实测支撑的布料仿真、拓扑感知轨迹合成与光度增强，实现 RGB 操作策略的零样本实机迁移。 📄
 - **2026-04-09** · [SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds](https://arxiv.org/abs/2604.08544) · `arXiv:2604.08544` - 结合场景数字化、柔性动力学校准和轨迹生成筛选的 real-to-sim-to-real 数据扩增流程。 📄
 - **2025-10-29** · [Sim-to-Real Gentle Manipulation of Deformable and Fragile Objects with Stress-Guided Reinforcement Learning](https://arxiv.org/abs/2510.25405) · `arXiv:2510.25405` - 通过应力惩罚奖励与从刚体到柔体的课程训练，将轻柔操作策略迁移到真实易损物体。 📄
@@ -83,6 +89,10 @@
 
 ## 基准测试与评估
 
+- [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) - 仿真平台生成并筛选自适应衣物操作轨迹，评测双臂展平和折叠策略。 📄 📊
+- [DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics](https://arxiv.org/abs/2606.04206) - 面向不同材料属性的绳索等可变形线性物体操作，提供可微仿真和基准。 📄 📊 🔧
+- [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948) - 以真实测量为依据，评估仿真器和视频世界模型在刚体及柔性任务中的物理保真度。 📄 📊
+- [Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation](https://arxiv.org/abs/2409.18297) - 包含人类和机器人衣物操作示范的多模态数据集，提供抓取点预测与子任务分解基准。 📄 📊
 - **2022-10-24** · [DaXBench: Benchmarking Deformable Object Manipulation with Differentiable Physics](https://arxiv.org/abs/2210.13066) · `arXiv:2210.13066` - 基于 JAX 的可微物理基准，涵盖布料、绳索和流体，支持规划、模仿学习与强化学习评估。 📄 📊
 - **2025-11-09** · [Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation featuring a High-Fidelity Scalable Simulator](https://arxiv.org/abs/2511.06434) · `arXiv:2511.06434` - 结合衣物网格、布料仿真器和真实运动测量，评估衣物仿真的物理保真度。 📄 📊
 - **2025-07-29** · [MoDeSuite: Robot Learning Task Suite for Benchmarking Mobile Manipulation with Deformable Objects](https://arxiv.org/abs/2507.21796) · `arXiv:2507.21796` - 面向柔性物体的移动操作任务集，提供强化学习、模仿学习基线与实机迁移实验。 📄 📊
@@ -105,6 +115,7 @@
 
 ## 基础仿真技术
 
+- [Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids](https://arxiv.org/abs/1810.01566) - 学习粒子动力学模型，用于刚体、柔性物体和流体等多种材料的操作控制。 📄
 - [AgentFEM Morph Lab](https://lab.haoming-luo.com/morph/) - 浏览器中的平面柔性杆形状设计工具：拖动目标或绘制曲线，探索分布式驱动。采用无接触准静态力学模型，不是机器人策略或实机测试基准。 🔧
 - **2021-06-09** · [DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://arxiv.org/abs/2106.05306) · `arXiv:2106.05306` - 支持干摩擦接触的可微布料仿真，用于参数辨识、辅助穿衣和控制。 📄 🔧
 - **2024-07-10** · [AdaptiGraph: Material-Adaptive Graph-Based Neural Dynamics for Robotic Manipulation](https://arxiv.org/abs/2407.07889) · `arXiv:2407.07889` - 结合材料条件化图动力学与在线物性估计，使操作模型适应未知柔性材料。 📄
@@ -118,6 +129,7 @@
 
 ## 综述与阅读指南
 
+- [Deformable and Fragile Object Manipulation: A Review and Prospect](https://www.preprints.org/manuscript/202508.0254/v1) - 综述柔性物体操作，重点讨论易损物体的感知、控制与约束。 📄
 - **2023-12-16** · [A Survey on Robotic Manipulation of Deformable Objects: Recent Advances, Open Challenges and New Frontiers](https://arxiv.org/abs/2312.10419) · `arXiv:2312.10419` - 综述：梳理柔性物体感知、建模与操作，重点覆盖数据驱动方法及开放研究问题。 📄
 - **2024-07-01** · [Unfolding the Literature: A Review of Robotic Cloth Manipulation](https://arxiv.org/abs/2407.01361) · `arXiv:2407.01361` - 综述：分析建模、感知、评测与操作如何处理织物差异，并梳理泛化挑战。 📄
 

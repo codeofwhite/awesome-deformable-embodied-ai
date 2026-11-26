@@ -28,6 +28,7 @@
 
 ## Simulation Environments & Platforms
 
+- [FLASH: Fast Learning via GPU-Accelerated Simulation for High-Fidelity Deformable Manipulation in Minutes](https://arxiv.org/abs/2604.17513) - GPU-native contact-rich deformable manipulation simulator with a parallel solver designed for scalable robot learning. 📄 🔧
 - **2022-02-01** · [RFUniverse: A Multiphysics Simulation Platform for Embodied AI](https://arxiv.org/abs/2202.00199) · `arXiv:2202.00199` - Multiphysics environment for household robot learning, including soft-body interactions, fluids, airflow, and heat transfer. 📄 🔧
 - **2020-03-19** · [SAPIEN: A SimulAted Part-based Interactive ENvironment](https://arxiv.org/abs/2003.08515) · `arXiv:2003.08515` - Interactive simulation environment based on PhysX, excelling at articulated and deformable object simulation. Widely used in Embodied AI research. 📄 🔧 ⭐
 - [Genesis World](https://genesis-world.readthedocs.io/) - Multi-physics simulation platform covering rigid, deformable, and fluid bodies. 29k+ GitHub stars. 🔧 ⭐
@@ -51,6 +52,10 @@
 
 ## Deformable Object Manipulation Methods
 
+- [Learning Visible Connectivity Dynamics for Cloth Smoothing](https://arxiv.org/abs/2105.10389) - Learns particle dynamics over inferred visible cloth connectivity to plan cloth smoothing from partial observations. 📄
+- [Learning Fabric Manipulation in the Real World with Human Videos](https://arxiv.org/abs/2211.02832) - Learns a real-robot fabric folding policy from a small number of human video demonstrations. 📄
+- [Dynamic Cloth Manipulation Considering Variable Stiffness and Material Change Using Deep Predictive Model with Parametric Bias](https://arxiv.org/abs/2409.15635) - Uses a predictive model with parametric bias and variable-stiffness control for dynamic cloth manipulation across materials. 📄
+- [Robot Deformable Object Manipulation via NMPC-generated Demonstrations in Deep Reinforcement Learning](https://arxiv.org/abs/2502.11375) - Uses nonlinear model predictive control to generate demonstrations for reinforcement learning of deformable-object manipulation. 📄
 - **2023-03-24** · [GarmentTracking: Category-Level Garment Pose Tracking](https://arxiv.org/abs/2303.13913) · `arXiv:2303.13913` - Online category-level garment pose tracking from point-cloud sequences, with a simulated folding dataset. 📄 📊
 - **2025-01-27** · [BiFold: Bimanual Cloth Folding with Language Guidance](https://arxiv.org/abs/2501.16458) · `arXiv:2501.16458` - Language-conditioned bimanual cloth folding using a vision-language model and an annotated folding dataset. 📄 📊
 - **2021-04-07** · [Demonstrating Cloth Folding to Robots: Design and Evaluation of a 2D and a 3D User Interface](https://arxiv.org/abs/2104.02968) · `arXiv:2104.02968` - Compares 2D and augmented-reality interfaces for demonstrating cloth folds with simulated previews. 📄
@@ -75,6 +80,7 @@
 
 ## Sim-to-Real Transfer
 
+- [Learning Visual Feedback Control for Dynamic Cloth Folding](https://arxiv.org/abs/2109.04771) - Trains visual-feedback folding policies with material randomization in simulation and evaluates transfer to real cloth manipulation. 📄
 - **2026-06-13** · [SimWeaver: Zero-Shot RGB Sim-to-Real for Deformable Manipulation](https://arxiv.org/abs/2606.15338) · `arXiv:2606.15338` - Combines measurement-backed cloth simulation, topology-aware trajectory synthesis, and photometric augmentation for RGB policy transfer. 📄
 - **2026-04-09** · [SIM1: Physics-Aligned Simulator as Zero-Shot Data Scaler in Deformable Worlds](https://arxiv.org/abs/2604.08544) · `arXiv:2604.08544` - Real-to-sim-to-real data generation with scene digitization, calibrated deformable dynamics, and filtered trajectory synthesis. 📄
 - **2025-10-29** · [Sim-to-Real Gentle Manipulation of Deformable and Fragile Objects with Stress-Guided Reinforcement Learning](https://arxiv.org/abs/2510.25405) · `arXiv:2510.25405` - Uses stress-penalized rewards and a rigid-to-deformable curriculum to transfer gentle manipulation policies to fragile real objects. 📄
@@ -83,6 +89,10 @@
 
 ## Benchmarks & Evaluation
 
+- [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) - Simulation platform that generates and filters adaptive garment manipulation trajectories and evaluates closed-loop policies. 📄 📊
+- [DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics](https://arxiv.org/abs/2606.04206) - Differentiable simulation and benchmark for manipulating deformable linear objects with varied material properties. 📄 📊 🔧
+- [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948) - Measurement-grounded benchmark comparing physical fidelity of simulators and video world models across rigid and deformable tasks. 📄 📊
+- [Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation](https://arxiv.org/abs/2409.18297) - Multimodal human and robot garment demonstrations with benchmarks for grasp-point prediction and subtask decomposition. 📄 📊
 - **2022-10-24** · [DaXBench: Benchmarking Deformable Object Manipulation with Differentiable Physics](https://arxiv.org/abs/2210.13066) · `arXiv:2210.13066` - JAX-based differentiable benchmark covering cloth, rope, and fluids for planning, imitation learning, and reinforcement learning. 📄 📊
 - **2025-11-09** · [Real Garment Benchmark (RGBench): A Comprehensive Benchmark for Robotic Garment Manipulation featuring a High-Fidelity Scalable Simulator](https://arxiv.org/abs/2511.06434) · `arXiv:2511.06434` - Combines garment meshes, a cloth simulator, and real-motion measurements to evaluate physical simulation fidelity. 📄 📊
 - **2025-07-29** · [MoDeSuite: Robot Learning Task Suite for Benchmarking Mobile Manipulation with Deformable Objects](https://arxiv.org/abs/2507.21796) · `arXiv:2507.21796` - Mobile manipulation task suite for deformable objects, with reinforcement and imitation learning baselines and real-robot transfer experiments. 📄 📊
@@ -105,7 +115,7 @@
 
 ## Foundational Simulation Techniques
 
-
+- [Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids](https://arxiv.org/abs/1810.01566) - Learns particle-based dynamics models for control across rigid, deformable, and fluid materials. 📄
 - [AgentFEM Morph Lab](https://lab.haoming-luo.com/morph/) - Browser-based planar soft-rod shape design: drag a target or draw a curve to explore distributed actuation with a quasistatic, contact-free mechanical model; not a robot-policy or hardware benchmark. 🔧
 - **2021-06-09** · [DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://arxiv.org/abs/2106.05306) · `arXiv:2106.05306` - Differentiable cloth simulation with dry frictional contact for parameter identification, assisted dressing, and control. 📄 🔧
 - **2024-07-10** · [AdaptiGraph: Material-Adaptive Graph-Based Neural Dynamics for Robotic Manipulation](https://arxiv.org/abs/2407.07889) · `arXiv:2407.07889` - Material-conditioned graph dynamics with online physical-property estimation for adapting manipulation to unfamiliar deformable materials. 📄
@@ -119,6 +129,7 @@
 
 ## Surveys & Reading Guides
 
+- [Deformable and Fragile Object Manipulation: A Review and Prospect](https://www.preprints.org/manuscript/202508.0254/v1) - Reviews deformable-object manipulation with emphasis on sensing, control, and constraints for fragile objects. 📄
 - **2023-12-16** · [A Survey on Robotic Manipulation of Deformable Objects: Recent Advances, Open Challenges and New Frontiers](https://arxiv.org/abs/2312.10419) · `arXiv:2312.10419` - Survey: reviews deformable-object perception, modeling, and manipulation, emphasizing data-driven approaches and open research challenges. 📄
 - **2024-07-01** · [Unfolding the Literature: A Review of Robotic Cloth Manipulation](https://arxiv.org/abs/2407.01361) · `arXiv:2407.01361` - Survey: reviews how textile variation is addressed in modeling, perception, benchmarking, and manipulation, and identifies generalization challenges. 📄
 
