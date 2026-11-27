@@ -1,163 +1,163 @@
 (() => {
   "use strict";
 
-  const header = document.querySelector("[data-header]");
-  const updateHeader = () => header?.classList.toggle("is-scrolled", window.scrollY > 24);
-  updateHeader();
-  window.addEventListener("scroll", updateHeader, { passive: true });
-
-  const canvas = document.querySelector("#soft-canvas");
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (!canvas) return;
-
+  const canvas = document.querySelector("#cloth-canvas");
   const context = canvas.getContext("2d");
   if (!context) return;
 
-  const pointer = { x: 0, y: 0, active: false };
-  const blob = {
-    centerX: 0,
-    centerY: 0,
-    radius: 0,
-    points: [],
-    count: 22
-  };
-  let width = 0;
-  let height = 0;
-  let pixelRatio = 1;
-  let animationFrame = 0;
+  const handle = document.querySelector("#cloth-handle");
+  const slider = document.querySelector("#cloth-lift");
+  const reset = document.querySelector("#cloth-reset");
+  const width = 560;
+  const height = 374;
+  const columns = 32;
+  const rows = 26;
+  let drag = null;
 
-  const resize = () => {
-    const bounds = canvas.getBoundingClientRect();
-    width = bounds.width;
-    height = bounds.height;
-    pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(width * pixelRatio);
-    canvas.height = Math.round(height * pixelRatio);
-    context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+  function clothPoint(u, v, lift) {
+    const weight = u ** 3 * v ** 2;
+    const folds = Math.sin((u * 2.1 + v * 3.8) * Math.PI);
+    const drape = 21 * Math.sin(Math.PI * u) * Math.sin(Math.PI * v);
+    const rise = lift * (146 * weight + 15 * folds * Math.sin(Math.PI * u) * v);
 
-    blob.centerX = width > 900 ? width * 0.76 : width * 0.7;
-    blob.centerY = height * 0.44;
-    blob.radius = Math.min(width, height) * (width > 900 ? 0.27 : 0.34);
-    blob.points = Array.from({ length: blob.count }, (_, index) => ({
-      angle: (Math.PI * 2 * index) / blob.count,
-      offset: 0,
-      velocity: 0,
-      phase: Math.random() * Math.PI * 2
-    }));
-  };
+    return [
+      76 + 267 * u + 139 * v - 79 * lift * weight,
+      115 + 14 * u + 157 * v + drape - rise,
+      rise - drape
+    ];
+  }
 
-  const setPointer = (event) => {
-    const bounds = canvas.getBoundingClientRect();
-    pointer.x = event.clientX - bounds.left;
-    pointer.y = event.clientY - bounds.top;
-    pointer.active = true;
-  };
-
-  const drawGrid = () => {
-    context.save();
-    context.strokeStyle = "rgba(170, 221, 195, 0.075)";
-    context.lineWidth = 1;
-    const spacing = 74;
-    for (let x = width % spacing; x < width; x += spacing) {
-      context.beginPath();
-      context.moveTo(x, 0);
-      context.lineTo(x, height);
-      context.stroke();
-    }
-    for (let y = height % spacing; y < height; y += spacing) {
-      context.beginPath();
-      context.moveTo(0, y);
-      context.lineTo(width, y);
-      context.stroke();
-    }
-    context.restore();
-  };
-
-  const drawBlob = (time) => {
-    const coordinates = blob.points.map((point, index) => {
-      const wave = reducedMotion ? 0 : Math.sin(time * 0.0007 + point.phase) * blob.radius * 0.045;
-      const baseX = blob.centerX + Math.cos(point.angle) * (blob.radius + point.offset + wave);
-      const baseY = blob.centerY + Math.sin(point.angle) * (blob.radius + point.offset + wave);
-
-      if (pointer.active && !reducedMotion) {
-        const distance = Math.hypot(pointer.x - baseX, pointer.y - baseY);
-        if (distance < blob.radius * 0.85) {
-          const influence = 1 - distance / (blob.radius * 0.85);
-          point.velocity -= influence * 1.3;
-        }
-      }
-      point.velocity += -point.offset * 0.018;
-      point.velocity *= 0.91;
-      point.offset += point.velocity;
-
-      const nextAngle = (Math.PI * 2 * (index + 1)) / blob.count;
-      return {
-        x: blob.centerX + Math.cos(point.angle) * (blob.radius + point.offset + wave),
-        y: blob.centerY + Math.sin(point.angle) * (blob.radius + point.offset + wave),
-        nextAngle
-      };
-    });
-
-    const gradient = context.createRadialGradient(
-      blob.centerX - blob.radius * 0.35,
-      blob.centerY - blob.radius * 0.35,
-      blob.radius * 0.05,
-      blob.centerX,
-      blob.centerY,
-      blob.radius * 1.2
-    );
-    gradient.addColorStop(0, "rgba(199, 255, 80, 0.28)");
-    gradient.addColorStop(0.52, "rgba(78, 210, 180, 0.17)");
-    gradient.addColorStop(1, "rgba(8, 30, 26, 0.02)");
-
-    context.save();
+  function path(points) {
     context.beginPath();
-    coordinates.forEach((point, index) => {
-      const next = coordinates[(index + 1) % coordinates.length];
-      const midpointX = (point.x + next.x) / 2;
-      const midpointY = (point.y + next.y) / 2;
-      if (index === 0) context.moveTo(midpointX, midpointY);
-      context.quadraticCurveTo(point.x, point.y, midpointX, midpointY);
-    });
-    context.closePath();
-    context.fillStyle = gradient;
-    context.fill();
-    context.strokeStyle = "rgba(167, 255, 216, 0.45)";
+    context.moveTo(points[0][0], points[0][1]);
+    for (const [x, y] of points.slice(1)) context.lineTo(x, y);
+  }
+
+  function draw() {
+    const lift = slider.valueAsNumber / 100;
+    const grid = Array.from({ length: rows + 1 }, (_, row) =>
+      Array.from({ length: columns + 1 }, (_, column) =>
+        clothPoint(column / columns, row / rows, lift)
+      )
+    );
+    context.clearRect(0, 0, width, height);
+
+    const restCorner = clothPoint(1, 1, 0);
+    const corner = grid[rows][columns];
+    handle.style.left = `${corner[0] / width * 100}%`;
+    handle.style.top = `${corner[1] / height * 100}%`;
+    context.setLineDash([4, 5]);
     context.lineWidth = 1;
+    context.strokeStyle = "#9e8d7c";
+    path([clothPoint(0, 0, 0), clothPoint(1, 0, 0), restCorner, clothPoint(0, 1, 0), clothPoint(0, 0, 0)]);
+    context.stroke();
+    path([restCorner, corner]);
+    context.stroke();
+    context.setLineDash([]);
+
+    for (let row = 0; row < rows; row += 1) {
+      for (let col = 0; col < columns; col += 1) {
+        const upper = grid[row][col];
+        const right = grid[row][col + 1];
+        const lower = grid[row + 1][col];
+        const diagonal = grid[row + 1][col + 1];
+        const slope = (right[2] - upper[2]) * 0.7 - (lower[2] - upper[2]) * 0.55;
+        const lightness = 67 + 21 * Math.tanh(slope / 6);
+        context.fillStyle = `hsl(20 43% ${lightness}%)`;
+        context.strokeStyle = context.fillStyle;
+        context.lineWidth = 0.8;
+        path([upper, right, diagonal, lower]);
+        context.closePath();
+        context.fill();
+        context.stroke();
+      }
+    }
+
+    context.strokeStyle = "#713c2b";
+    context.globalAlpha = 0.37;
+    context.lineWidth = 0.8;
+    for (let row = 0; row <= rows; row += 2) {
+      path(grid[row]);
+      context.stroke();
+    }
+    for (let col = 0; col <= columns; col += 2) {
+      path(grid.map((row) => row[col]));
+      context.stroke();
+    }
+    context.globalAlpha = 1;
+    context.strokeStyle = "#673c2e";
+    context.lineWidth = 1.4;
+    path([
+      ...grid[0],
+      ...grid.slice(1).map((row) => row[columns]),
+      ...grid[rows].slice(0, -1).reverse(),
+      ...grid.slice(1, -1).reverse().map((row) => row[0])
+    ]);
+    context.closePath();
     context.stroke();
 
-    context.clip();
-    context.strokeStyle = "rgba(199, 255, 80, 0.12)";
-    const step = Math.max(28, blob.radius / 8);
-    for (let y = blob.centerY - blob.radius; y <= blob.centerY + blob.radius; y += step) {
-      context.beginPath();
-      context.moveTo(blob.centerX - blob.radius * 1.1, y);
-      context.bezierCurveTo(blob.centerX - blob.radius * .2, y + 22, blob.centerX + blob.radius * .2, y - 22, blob.centerX + blob.radius * 1.1, y);
-      context.stroke();
-    }
-    context.restore();
+    context.beginPath();
+    context.arc(corner[0], corner[1], 10, 0, Math.PI * 2);
+    context.fillStyle = "#faf6ee";
+    context.fill();
+    context.stroke();
+    context.beginPath();
+    context.arc(corner[0], corner[1], 3.5, 0, Math.PI * 2);
+    context.fillStyle = "#793d2a";
+    context.fill();
+  }
 
-    coordinates.forEach((point, index) => {
-      if (index % 2 !== 0) return;
-      context.beginPath();
-      context.arc(point.x, point.y, 1.7, 0, Math.PI * 2);
-      context.fillStyle = "rgba(199, 255, 80, 0.7)";
-      context.fill();
-    });
-  };
+  function resize() {
+    const bounds = canvas.getBoundingClientRect();
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(bounds.width * ratio);
+    canvas.height = Math.round(bounds.height * ratio);
+    context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
+    draw();
+  }
 
-  const render = (time = 0) => {
-    context.clearRect(0, 0, width, height);
-    drawGrid();
-    drawBlob(time);
-    if (!reducedMotion) animationFrame = requestAnimationFrame(render);
-  };
+  function pointerPosition(event) {
+    const bounds = canvas.getBoundingClientRect();
+    return [(event.clientX - bounds.left) * width / bounds.width, (event.clientY - bounds.top) * height / bounds.height];
+  }
 
+  handle.addEventListener("pointerdown", (event) => {
+    if (!event.isPrimary || event.button !== 0) return;
+    const [x, y] = pointerPosition(event);
+    drag = { id: event.pointerId, x, y, start: slider.valueAsNumber };
+    handle.setPointerCapture(event.pointerId);
+    handle.classList.add("is-dragging");
+  });
+
+  handle.addEventListener("pointermove", (event) => {
+    if (!drag || drag.id !== event.pointerId) return;
+    const [x, y] = pointerPosition(event);
+    // Project pointer movement onto the corner's path between the two endpoints.
+    const [startX, startY] = clothPoint(1, 1, 0);
+    const [endX, endY] = clothPoint(1, 1, 1);
+    const dx = endX - startX;
+    const dy = endY - startY;
+    const delta = ((x - drag.x) * dx + (y - drag.y) * dy) / (dx * dx + dy * dy);
+    slider.value = String(Math.round(Math.max(0, Math.min(100, drag.start + delta * 100))));
+    draw();
+  });
+
+  handle.addEventListener("lostpointercapture", () => {
+    drag = null;
+    handle.classList.remove("is-dragging");
+  });
+
+  slider.addEventListener("input", draw);
+  reset.addEventListener("click", () => {
+    slider.value = slider.defaultValue;
+    draw();
+  });
+
+  canvas.hidden = false;
+  handle.hidden = false;
+  document.querySelector("#cloth-fallback").hidden = true;
+  document.querySelector("#cloth-controls").hidden = false;
+  document.querySelector("#cloth-hint").hidden = false;
   resize();
-  render();
-  window.addEventListener("resize", resize, { passive: true });
-  canvas.addEventListener("pointermove", setPointer, { passive: true });
-  canvas.addEventListener("pointerleave", () => { pointer.active = false; }, { passive: true });
-
-  window.addEventListener("pagehide", () => cancelAnimationFrame(animationFrame), { once: true });
+  new ResizeObserver(resize).observe(canvas);
 })();
