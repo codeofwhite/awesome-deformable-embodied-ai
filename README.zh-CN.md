@@ -1,14 +1,17 @@
 # Awesome 具身智能柔性物体仿真与操作 🧸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)
+**A project by iPPLab**
 
-**A project by IPPLAB**
-
-[Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)
+[![Project Page](https://img.shields.io/badge/Project-Page-803d2a)](https://codeofwhite.github.io/awesome-deformable-embodied-ai/)
+[![English](https://img.shields.io/badge/English-57534e)](https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/README.md)
+[![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-57534e)](https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/README.zh-CN.md)
+[![iPPLab homepage](https://img.shields.io/badge/iPPLab-Homepage-57534e)](https://weihaoyu.com/)
 
 > 面向具身智能的柔性物体仿真与操作精选资源 — 仿真环境、感知与控制、策略学习、Sim-to-Real 迁移、基准测试、资产生成与综述。
 
-[Project website](https://codeofwhite.github.io/awesome-deformable-embodied-ai/) | [English](README.md) | [中文](README.zh-CN.md)
+![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)
+
+[Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)
 
 ---
 

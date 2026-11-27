@@ -1,14 +1,17 @@
 # Awesome Deformable Object Simulation and Manipulation for Embodied AI 🧸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)
+**A project by iPPLab**
 
-**A project by IPPLAB**
-
-[Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)
+[![Project Page](https://img.shields.io/badge/Project-Page-803d2a)](https://codeofwhite.github.io/awesome-deformable-embodied-ai/)
+[![English](https://img.shields.io/badge/English-57534e)](https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/README.md)
+[![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-57534e)](https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/README.zh-CN.md)
+[![iPPLab homepage](https://img.shields.io/badge/iPPLab-Homepage-57534e)](https://weihaoyu.com/)
 
 > A curated list of resources on deformable object simulation and manipulation (cloth, rope, soft bodies) for embodied intelligence — simulation environments, perception and control, policy learning, sim-to-real transfer, benchmarks, asset generation, and surveys.
 
-[Project website](https://codeofwhite.github.io/awesome-deformable-embodied-ai/) | [English](README.md) | [中文](README.zh-CN.md)
+![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)
+
+[Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)
 
 ---
 

@@ -68,19 +68,25 @@ def generate(data: dict, lang: str, output_path: Path):
     meta = data["meta"]
     title = meta[f"title_{lang}"]
     desc = meta[f"description_{lang}"]
+    project = "https://codeofwhite.github.io/awesome-deformable-embodied-ai/"
+    readme = "https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/"
+    badges = "https://img.shields.io/badge/"
 
     lines = [
         f"# {title} 🧸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
         "",
-        "![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)",
+        "**A project by iPPLab**",
         "",
-        "**A project by IPPLAB**",
-        "",
-        "[Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)",
+        f"[![Project Page]({badges}Project-Page-803d2a)]({project})",
+        f"[![English]({badges}English-57534e)]({readme}README.md)",
+        f"[![中文]({badges}%E4%B8%AD%E6%96%87-57534e)]({readme}README.zh-CN.md)",
+        f"[![iPPLab homepage]({badges}iPPLab-Homepage-57534e)](https://weihaoyu.com/)",
         "",
         f"> {desc}",
         "",
-        "[Project website](https://codeofwhite.github.io/awesome-deformable-embodied-ai/) | [English](README.md) | [中文](README.zh-CN.md)",
+        "![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)",
+        "",
+        f"[Cloth dataset directory / 衣物数据集目录]({project}datasets/cloth-datasets.html)",
         "",
         "---",
         "",
