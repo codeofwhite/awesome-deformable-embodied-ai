@@ -55,6 +55,12 @@
 
 ## 柔性物体操作方法
 
+- **2026-10-22** · [In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations](https://arxiv.org/abs/2610.30988) · `arXiv:2610.30988` - 从仿真交互学习衣物世界模型，利用历史局部点云规划双臂折叠，并在仿真和实机上验证。 📄
+- **2026-09-25** · [Vision-Based 6-DoF Grasp Pose Estimation for Robot Cloth Unfolding](https://arxiv.org/abs/2609.31452) · `arXiv:2609.31452` - CeDiRNet-6DoF 预测悬挂布料展开所需的重抓点和六自由度抓取位姿，并在双臂实机上评估。 📄
+- **2026-08-11** · [Precise Top-Layer Fabric Segmentation for Fabric Destacking with Edge- and Shape-Aware Deep Networks](https://arxiv.org/abs/2608.10648) · `arXiv:2608.10648` - 结合边界与 CAD 形状监督分割最上层布料，并在真实图像数据集上评估。 📄
+- **2026-06-23** · [Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement](https://arxiv.org/abs/2606.24552) · `arXiv:2606.24552` - 从单张图像估计布料状态，利用 FLASH 在线仿真优化折叠动作，并在实机上验证折叠中途的扰动纠正。 📄
+- **2025-10-01** · [RTFF: Random-to-Target Fabric Flattening Policy using Dual-Arm Manipulator](https://arxiv.org/abs/2510.00814) · `arXiv:2510.00814` - 结合基于网格的模仿学习与视觉伺服，在双臂实机上将布料展平并对齐用户指定的位姿。 📄
+- **2022-07-22** · [Learning to Singulate Layers of Cloth using Tactile Feedback](https://arxiv.org/abs/2207.11196) · `arXiv:2207.11196` - 利用 ReSkin 触觉传感器和学习得到的层数分类器，在实机上从布料堆中抓取指定的一层或两层。 📄
 - [Learning Visible Connectivity Dynamics for Cloth Smoothing](https://arxiv.org/abs/2105.10389) - 从部分观测推断布料可见连接关系并学习粒子动力学，用于规划布料展平。 📄
 - [Learning Fabric Manipulation in the Real World with Human Videos](https://arxiv.org/abs/2211.02832) - 从少量人类视频示范学习布料折叠策略，并在真实机器人上执行。 📄
 - [Dynamic Cloth Manipulation Considering Variable Stiffness and Material Change Using Deep Predictive Model with Parametric Bias](https://arxiv.org/abs/2409.15635) - 结合参数偏置预测模型和可变刚度控制，研究不同材料下的动态布料操作。 📄
@@ -92,6 +98,9 @@
 
 ## 基准测试与评估
 
+- **2026-11-23** · [FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator](https://arxiv.org/abs/2611.31577) · `arXiv:2611.31577` - 基于 Newton 的接触驱动仿真器与一万件可仿真资产，在六项任务中评估双臂布料操作策略。 📄 📊
+- **2026-09-11** · [FoldNet++: a Large-Scale Synthetic Dataset for Robotic T-Shirt Folding and Unfolding](https://arxiv.org/abs/2609.12433) · `arXiv:2609.12433` - 提供覆盖六种机器人本体的 12 万条带标注 T 恤操作仿真轨迹，并评估向实机迁移。 📄 📊
+- **2026-09-09** · [RoboFolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects](https://arxiv.org/abs/2609.10243) · `arXiv:2609.10243` - 汇集超过 2,000 小时的实机数据，提供以衣物折叠为主的长时序操作标准化实机评估。 📄 📊
 - [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) - 仿真平台生成并筛选自适应衣物操作轨迹，评测双臂展平和折叠策略。 📄 📊
 - [DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics](https://arxiv.org/abs/2606.04206) - 面向不同材料属性的绳索等可变形线性物体操作，提供可微仿真和基准。 📄 📊 🔧
 - [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948) - 以真实测量为依据，评估仿真器和视频世界模型在刚体及柔性任务中的物理保真度。 📄 📊

@@ -55,6 +55,12 @@
 
 ## Deformable Object Manipulation Methods
 
+- **2026-10-22** · [In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations](https://arxiv.org/abs/2610.30988) · `arXiv:2610.30988` - Learns a garment world model from simulated interactions and uses partial point-cloud histories to plan bimanual folding in simulation and on real robots. 📄
+- **2026-09-25** · [Vision-Based 6-DoF Grasp Pose Estimation for Robot Cloth Unfolding](https://arxiv.org/abs/2609.31452) · `arXiv:2609.31452` - CeDiRNet-6DoF predicts regrasp points and 6-DoF grasp poses for unfolding hanging cloth, evaluated on a real dual-arm setup. 📄
+- **2026-08-11** · [Precise Top-Layer Fabric Segmentation for Fabric Destacking with Edge- and Shape-Aware Deep Networks](https://arxiv.org/abs/2608.10648) · `arXiv:2608.10648` - Uses boundary and CAD-derived shape supervision to segment the top fabric layer, evaluated on a real-world image dataset. 📄
+- **2026-06-23** · [Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement](https://arxiv.org/abs/2606.24552) · `arXiv:2606.24552` - Uses single-image cloth state estimation and online FLASH rollouts to refine folding actions and correct mid-fold disturbances on a real robot. 📄
+- **2025-10-01** · [RTFF: Random-to-Target Fabric Flattening Policy using Dual-Arm Manipulator](https://arxiv.org/abs/2510.00814) · `arXiv:2510.00814` - Combines mesh-based imitation learning and visual servoing to flatten cloth into user-specified poses on a real dual-arm system. 📄
+- **2022-07-22** · [Learning to Singulate Layers of Cloth using Tactile Feedback](https://arxiv.org/abs/2207.11196) · `arXiv:2207.11196` - Uses a ReSkin sensor and a learned layer-count classifier to grasp one or two layers from a cloth stack in real-robot trials. 📄
 - [Learning Visible Connectivity Dynamics for Cloth Smoothing](https://arxiv.org/abs/2105.10389) - Learns particle dynamics over inferred visible cloth connectivity to plan cloth smoothing from partial observations. 📄
 - [Learning Fabric Manipulation in the Real World with Human Videos](https://arxiv.org/abs/2211.02832) - Learns a real-robot fabric folding policy from a small number of human video demonstrations. 📄
 - [Dynamic Cloth Manipulation Considering Variable Stiffness and Material Change Using Deep Predictive Model with Parametric Bias](https://arxiv.org/abs/2409.15635) - Uses a predictive model with parametric bias and variable-stiffness control for dynamic cloth manipulation across materials. 📄
@@ -92,6 +98,9 @@
 
 ## Benchmarks & Evaluation
 
+- **2026-11-23** · [FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator](https://arxiv.org/abs/2611.31577) · `arXiv:2611.31577` - Evaluates bimanual fabric policies on six tasks with a contact-driven Newton simulator and 10,000 simulation-ready assets. 📄 📊
+- **2026-09-11** · [FoldNet++: a Large-Scale Synthetic Dataset for Robotic T-Shirt Folding and Unfolding](https://arxiv.org/abs/2609.12433) · `arXiv:2609.12433` - Provides 120,000 annotated synthetic T-shirt manipulation episodes across six robot embodiments and evaluates transfer to real robots. 📄 📊
+- **2026-09-09** · [RoboFolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects](https://arxiv.org/abs/2609.10243) · `arXiv:2609.10243` - Pairs over 2,000 hours of real-robot data with standardized physical evaluation for long-horizon manipulation centered on garment folding. 📄 📊
 - [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) - Simulation platform that generates and filters adaptive garment manipulation trajectories and evaluates closed-loop policies. 📄 📊
 - [DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics](https://arxiv.org/abs/2606.04206) - Differentiable simulation and benchmark for manipulating deformable linear objects with varied material properties. 📄 📊 🔧
 - [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948) - Measurement-grounded benchmark comparing physical fidelity of simulators and video world models across rigid and deformable tasks. 📄 📊

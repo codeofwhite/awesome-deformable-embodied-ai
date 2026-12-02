@@ -183,6 +183,57 @@ sections:
     title_en: "Deformable Object Manipulation Methods"
     title_zh: "柔性物体操作方法"
     papers:
+      - title: "In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations"
+        url: "https://arxiv.org/abs/2610.30988"
+        submitted: "2026-10-22"
+        year: 2026
+        tags: [paper]
+        desc_en: "Learns a garment world model from simulated interactions and uses partial point-cloud histories to plan bimanual folding in simulation and on real robots."
+        desc_zh: "从仿真交互学习衣物世界模型，利用历史局部点云规划双臂折叠，并在仿真和实机上验证。"
+
+      - title: "Vision-Based 6-DoF Grasp Pose Estimation for Robot Cloth Unfolding"
+        url: "https://arxiv.org/abs/2609.31452"
+        submitted: "2026-09-25"
+        year: 2026
+        venue: "IEEE Transactions on Cybernetics"
+        tags: [paper]
+        desc_en: "CeDiRNet-6DoF predicts regrasp points and 6-DoF grasp poses for unfolding hanging cloth, evaluated on a real dual-arm setup."
+        desc_zh: "CeDiRNet-6DoF 预测悬挂布料展开所需的重抓点和六自由度抓取位姿，并在双臂实机上评估。"
+
+      - title: "Precise Top-Layer Fabric Segmentation for Fabric Destacking with Edge- and Shape-Aware Deep Networks"
+        url: "https://arxiv.org/abs/2608.10648"
+        submitted: "2026-08-11"
+        year: 2026
+        venue: "ICMA 2025"
+        tags: [paper]
+        desc_en: "Uses boundary and CAD-derived shape supervision to segment the top fabric layer, evaluated on a real-world image dataset."
+        desc_zh: "结合边界与 CAD 形状监督分割最上层布料，并在真实图像数据集上评估。"
+
+      - title: "Enabling Robust Cloth Manipulation via Inference-Time Simulator-in-the-Loop Refinement"
+        url: "https://arxiv.org/abs/2606.24552"
+        submitted: "2026-06-23"
+        year: 2026
+        tags: [paper]
+        desc_en: "Uses single-image cloth state estimation and online FLASH rollouts to refine folding actions and correct mid-fold disturbances on a real robot."
+        desc_zh: "从单张图像估计布料状态，利用 FLASH 在线仿真优化折叠动作，并在实机上验证折叠中途的扰动纠正。"
+
+      - title: "RTFF: Random-to-Target Fabric Flattening Policy using Dual-Arm Manipulator"
+        url: "https://arxiv.org/abs/2510.00814"
+        submitted: "2025-10-01"
+        year: 2025
+        tags: [paper]
+        desc_en: "Combines mesh-based imitation learning and visual servoing to flatten cloth into user-specified poses on a real dual-arm system."
+        desc_zh: "结合基于网格的模仿学习与视觉伺服，在双臂实机上将布料展平并对齐用户指定的位姿。"
+
+      - title: "Learning to Singulate Layers of Cloth using Tactile Feedback"
+        url: "https://arxiv.org/abs/2207.11196"
+        submitted: "2022-07-22"
+        year: 2022
+        venue: "IROS 2022"
+        tags: [paper]
+        desc_en: "Uses a ReSkin sensor and a learned layer-count classifier to grasp one or two layers from a cloth stack in real-robot trials."
+        desc_zh: "利用 ReSkin 触觉传感器和学习得到的层数分类器，在实机上从布料堆中抓取指定的一层或两层。"
+
       - title: "Learning Visible Connectivity Dynamics for Cloth Smoothing"
         url: "https://arxiv.org/abs/2105.10389"
         tags: [paper]
@@ -430,6 +481,31 @@ sections:
     title_en: "Benchmarks & Evaluation"
     title_zh: "基准测试与评估"
     papers:
+      - title: "FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator"
+        url: "https://arxiv.org/abs/2611.31577"
+        submitted: "2026-11-23"
+        year: 2026
+        tags: [paper, benchmark, dataset]
+        desc_en: "Evaluates bimanual fabric policies on six tasks with a contact-driven Newton simulator and 10,000 simulation-ready assets."
+        desc_zh: "基于 Newton 的接触驱动仿真器与一万件可仿真资产，在六项任务中评估双臂布料操作策略。"
+
+      - title: "FoldNet++: a Large-Scale Synthetic Dataset for Robotic T-Shirt Folding and Unfolding"
+        url: "https://arxiv.org/abs/2609.12433"
+        submitted: "2026-09-11"
+        year: 2026
+        venue: "CoRL 2026"
+        tags: [paper, dataset]
+        desc_en: "Provides 120,000 annotated synthetic T-shirt manipulation episodes across six robot embodiments and evaluates transfer to real robots."
+        desc_zh: "提供覆盖六种机器人本体的 12 万条带标注 T 恤操作仿真轨迹，并评估向实机迁移。"
+
+      - title: "RoboFolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects"
+        url: "https://arxiv.org/abs/2609.10243"
+        submitted: "2026-09-09"
+        year: 2026
+        tags: [paper, benchmark, dataset]
+        desc_en: "Pairs over 2,000 hours of real-robot data with standardized physical evaluation for long-horizon manipulation centered on garment folding."
+        desc_zh: "汇集超过 2,000 小时的实机数据，提供以衣物折叠为主的长时序操作标准化实机评估。"
+
       - title: "ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding"
         url: "https://arxiv.org/abs/2611.01190"
         tags: [paper, benchmark]
