@@ -9,7 +9,7 @@
 
 > A curated list of resources on deformable object simulation and manipulation (cloth, rope, soft bodies) for embodied intelligence — simulation environments, perception and control, policy learning, sim-to-real transfer, benchmarks, asset generation, and surveys.
 
-![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)
+![Soft Body Atlas cover with a cloth mesh lifted at one corner](assets/deformable-manipulation.svg)
 
 [Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)
 

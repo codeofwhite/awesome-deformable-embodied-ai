@@ -9,7 +9,7 @@
 
 > 面向具身智能的柔性物体仿真与操作精选资源 — 仿真环境、感知与控制、策略学习、Sim-to-Real 迁移、基准测试、资产生成与综述。
 
-![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)
+![Soft Body Atlas cover with a cloth mesh lifted at one corner](assets/deformable-manipulation.svg)
 
 [Cloth dataset directory / 衣物数据集目录](https://codeofwhite.github.io/awesome-deformable-embodied-ai/datasets/cloth-datasets.html)
 

@@ -84,7 +84,7 @@ def generate(data: dict, lang: str, output_path: Path):
         "",
         f"> {desc}",
         "",
-        "![Robotic grippers manipulating deformable cloth](assets/deformable-manipulation.svg)",
+        "![Soft Body Atlas cover with a cloth mesh lifted at one corner](assets/deformable-manipulation.svg)",
         "",
         f"[Cloth dataset directory / 衣物数据集目录]({project}datasets/cloth-datasets.html)",
         "",
