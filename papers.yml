@@ -652,7 +652,7 @@ sections:
         venue: ECCV
         year: 2026
         tags: [paper]
-        desc_en: "3D garment generation via differentiable geometry images (no integrated physics yet)."
+        desc_en: "Generates 3D garments via differentiable geometry images (no integrated physics yet)."
         desc_zh: "基于可微几何图像的 3D 衣物生成方案（暂未集成物理特性）。"
 
       - title: "PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos"

@@ -1,6 +1,6 @@
 # Awesome 具身智能柔性物体仿真与操作 🧸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**A project by iPPLab**
+A project by iPPLab.
 
 [![Project Page](https://img.shields.io/badge/Project-Page-803d2a)](https://codeofwhite.github.io/awesome-deformable-embodied-ai/)
 [![English](https://img.shields.io/badge/English-57534e)](https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/README.md)

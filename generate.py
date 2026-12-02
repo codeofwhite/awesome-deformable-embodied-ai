@@ -75,7 +75,7 @@ def generate(data: dict, lang: str, output_path: Path):
     lines = [
         f"# {title} 🧸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)",
         "",
-        "**A project by iPPLab**",
+        "A project by iPPLab.",
         "",
         f"[![Project Page]({badges}Project-Page-803d2a)]({project})",
         f"[![English]({badges}English-57534e)]({readme}README.md)",

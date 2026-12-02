@@ -1,6 +1,6 @@
 # Awesome Deformable Object Simulation and Manipulation for Embodied AI 🧸 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**A project by iPPLab**
+A project by iPPLab.
 
 [![Project Page](https://img.shields.io/badge/Project-Page-803d2a)](https://codeofwhite.github.io/awesome-deformable-embodied-ai/)
 [![English](https://img.shields.io/badge/English-57534e)](https://github.com/codeofwhite/awesome-deformable-embodied-ai/blob/main/README.md)
@@ -121,7 +121,7 @@
 - **2025-07-16** · [PhysX-3D: Physical-Grounded 3D Asset Generation](https://arxiv.org/abs/2507.12465) · `arXiv:2507.12465` - End-to-end paradigm for physical-grounded 3D asset generation with PhysXNet dataset. 📄 ⭐
 - **2025-11-17** · [PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image](https://arxiv.org/abs/2511.13648) · `arXiv:2511.13648` - Generate simulation-ready 3D assets with physical properties from a single image. 📄
 - **2026-05-20** · [PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects](https://arxiv.org/abs/2605.21572) · `arXiv:2605.21572` - First to include deformable objects in PhysX generation scope, unifying rigid/deformable/articulated. 📄 ⭐
-- **2026-07-15** · [DiffGI: Differentiable Geometry Images](https://arxiv.org/abs/2607.13365) · `arXiv:2607.13365` - 3D garment generation via differentiable geometry images (no integrated physics yet). 📄
+- **2026-07-15** · [DiffGI: Differentiable Geometry Images](https://arxiv.org/abs/2607.13365) · `arXiv:2607.13365` - Generates 3D garments via differentiable geometry images (no integrated physics yet). 📄
 - **2025-03-23** · [PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos](https://arxiv.org/abs/2503.17973) · `arXiv:2503.17973` - Physics-informed reconstruction and simulation of deformable objects from video; a precursor to Real2Render2Real and DeformGen. 📄 ⭐
 - **2024-09-12** · [Gaussian Garments: Reconstructing Simulation-Ready Clothing with Photorealistic Appearance from Multi-View Video](https://arxiv.org/abs/2409.08189) · `arXiv:2409.08189` - Reconstructs simulation-ready, photorealistic standalone garment assets from multi-view video. 📄
 
