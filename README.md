@@ -116,6 +116,7 @@ A project by iPPLab.
 ## 3D Asset Generation for Simulation
 
 - **2026-01-24** · [EMPM: Embodied MPM for Modeling and Simulation of Deformable Objects](https://arxiv.org/abs/2601.17251) · `arXiv:2601.17251` - Reconstructs deformable objects from RGB-D videos and identifies material parameters with differentiable MPM and online sensory feedback. 📄
+- **2023-11-21** · [Physics-guided Shape-from-Template: Monocular Video Perception through Neural Surrogate Models](https://arxiv.org/abs/2311.12796) · `arXiv:2311.12796` - Reconstructs cloth shape from monocular RGB video and estimates stretch, shear, and bending stiffness using a physics-guided neural surrogate and differentiable rendering. 📄
 - **2025-11-11** · [NeuSpring: Neural Spring Fields for Reconstruction and Simulation of Deformable Objects from Videos](https://arxiv.org/abs/2511.08310) · `arXiv:2511.08310` - Reconstructs deformable digital twins using piecewise spring topology and neural spring fields for spatially varying physical properties. 📄
 - **2026-01-14** · [Image2Garment: Simulation-ready Garment Generation from a Single Image](https://arxiv.org/abs/2601.09658) · `arXiv:2601.09658` - Predicts garment geometry and fabric physics from a single image using material attributes and measured material-to-physics mappings. 📄
 - **2025-07-16** · [PhysX-3D: Physical-Grounded 3D Asset Generation](https://arxiv.org/abs/2507.12465) · `arXiv:2507.12465` - End-to-end paradigm for physical-grounded 3D asset generation with PhysXNet dataset. 📄 ⭐
@@ -127,6 +128,7 @@ A project by iPPLab.
 
 ## Foundational Simulation Techniques
 
+- [Neural Deformable Optimizer (NeDO)](https://zhoujingyu.com/nedo/) - Learns an iterative solver that minimizes the implicit Euler incremental potential and uses penetration truncation to handle cloth contact, with a simulated Franka shirt-folding example and a simplified inference release. 📄 🔧
 - [Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids](https://arxiv.org/abs/1810.01566) - Learns particle-based dynamics models for control across rigid, deformable, and fluid materials. 📄
 - [AgentFEM Morph Lab](https://lab.haoming-luo.com/morph/) - Browser-based planar soft-rod shape design: drag a target or draw a curve to explore distributed actuation with a quasistatic, contact-free mechanical model; not a robot-policy or hardware benchmark. 🔧
 - **2021-06-09** · [DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://arxiv.org/abs/2106.05306) · `arXiv:2106.05306` - Differentiable cloth simulation with dry frictional contact for parameter identification, assisted dressing, and control. 📄 🔧

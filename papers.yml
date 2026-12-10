@@ -600,6 +600,14 @@ sections:
         desc_en: "Reconstructs deformable objects from RGB-D videos and identifies material parameters with differentiable MPM and online sensory feedback."
         desc_zh: "从 RGB-D 视频重建柔性物体，利用可微 MPM 与在线感知反馈辨识材料参数。"
 
+      - title: "Physics-guided Shape-from-Template: Monocular Video Perception through Neural Surrogate Models"
+        url: "https://arxiv.org/abs/2311.12796"
+        submitted: "2023-11-21"
+        year: 2023
+        tags: [paper]
+        desc_en: "Reconstructs cloth shape from monocular RGB video and estimates stretch, shear, and bending stiffness using a physics-guided neural surrogate and differentiable rendering."
+        desc_zh: "利用物理引导的神经代理模型和可微渲染，从单目 RGB 视频重建布料形状并估计拉伸、剪切和弯曲刚度。"
+
       - title: "NeuSpring: Neural Spring Fields for Reconstruction and Simulation of Deformable Objects from Videos"
         url: "https://arxiv.org/abs/2511.08310"
         submitted: "2025-11-11"
@@ -675,6 +683,13 @@ sections:
     title_en: "Foundational Simulation Techniques"
     title_zh: "基础仿真技术"
     papers:
+      - title: "Neural Deformable Optimizer (NeDO)"
+        url: "https://zhoujingyu.com/nedo/"
+        year: 2026
+        tags: [paper, tool]
+        desc_en: "Learns an iterative solver that minimizes the implicit Euler incremental potential and uses penetration truncation to handle cloth contact, with a simulated Franka shirt-folding example and a simplified inference release."
+        desc_zh: "用学习型迭代求解器最小化隐式欧拉增量势能，以穿透截断处理布料接触，并提供 Franka 折衣仿真示例和简化推理实现。"
+
       - title: "Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids"
         url: "https://arxiv.org/abs/1810.01566"
         tags: [paper]

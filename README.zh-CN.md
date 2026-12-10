@@ -116,6 +116,7 @@ A project by iPPLab.
 ## 面向仿真的 3D 资产生成
 
 - **2026-01-24** · [EMPM: Embodied MPM for Modeling and Simulation of Deformable Objects](https://arxiv.org/abs/2601.17251) · `arXiv:2601.17251` - 从 RGB-D 视频重建柔性物体，利用可微 MPM 与在线感知反馈辨识材料参数。 📄
+- **2023-11-21** · [Physics-guided Shape-from-Template: Monocular Video Perception through Neural Surrogate Models](https://arxiv.org/abs/2311.12796) · `arXiv:2311.12796` - 利用物理引导的神经代理模型和可微渲染，从单目 RGB 视频重建布料形状并估计拉伸、剪切和弯曲刚度。 📄
 - **2025-11-11** · [NeuSpring: Neural Spring Fields for Reconstruction and Simulation of Deformable Objects from Videos](https://arxiv.org/abs/2511.08310) · `arXiv:2511.08310` - 通过分区弹簧拓扑与表示空间变化物性的神经弹簧场重建可仿真的柔体数字孪生。 📄
 - **2026-01-14** · [Image2Garment: Simulation-ready Garment Generation from a Single Image](https://arxiv.org/abs/2601.09658) · `arXiv:2601.09658` - 从单图预测衣物几何与面料物理参数，借助材料属性和实测材料到物理参数映射生成可仿真衣物。 📄
 - **2025-07-16** · [PhysX-3D: Physical-Grounded 3D Asset Generation](https://arxiv.org/abs/2507.12465) · `arXiv:2507.12465` - 端到端的物理驱动 3D 资产生成范式，包含 PhysXNet 数据集。 📄 ⭐
@@ -127,6 +128,7 @@ A project by iPPLab.
 
 ## 基础仿真技术
 
+- [Neural Deformable Optimizer (NeDO)](https://zhoujingyu.com/nedo/) - 用学习型迭代求解器最小化隐式欧拉增量势能，以穿透截断处理布料接触，并提供 Franka 折衣仿真示例和简化推理实现。 📄 🔧
 - [Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids](https://arxiv.org/abs/1810.01566) - 学习粒子动力学模型，用于刚体、柔性物体和流体等多种材料的操作控制。 📄
 - [AgentFEM Morph Lab](https://lab.haoming-luo.com/morph/) - 浏览器中的平面柔性杆形状设计工具：拖动目标或绘制曲线，探索分布式驱动。采用无接触准静态力学模型，不是机器人策略或实机测试基准。 🔧
 - **2021-06-09** · [DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://arxiv.org/abs/2106.05306) · `arXiv:2106.05306` - 支持干摩擦接触的可微布料仿真，用于参数辨识、辅助穿衣和控制。 📄 🔧
