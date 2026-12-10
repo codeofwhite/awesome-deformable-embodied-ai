@@ -7,7 +7,7 @@
 #
 # To add a new paper: append an entry to the right section.
 # Then run: python generate.py
-# It will auto-generate README.md (EN) and README.zh-CN.md (CN).
+# It will update both READMEs and the homepage Latest Works section.
 # ============================================================
 
 meta:
@@ -23,6 +23,7 @@ meta:
 #   - venue:    (optional) conference / journal
 #   - year:     first public preprint year
 #   - submitted: verified first arXiv submission date (YYYY-MM-DD)
+#   - released: verified first public date for papers without an arXiv submission date (YYYY-MM-DD)
 #   - tags:     list of [paper, tool, dataset, benchmark, star]
 #   - desc_en:  one-line English description
 #   - desc_zh:  one-line Chinese description
@@ -508,6 +509,7 @@ sections:
 
       - title: "ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding"
         url: "https://arxiv.org/abs/2611.01190"
+        submitted: "2026-10-31"
         tags: [paper, benchmark]
         desc_en: "Simulation platform that generates and filters adaptive garment manipulation trajectories and evaluates closed-loop policies."
         desc_zh: "仿真平台生成并筛选自适应衣物操作轨迹，评测双臂展平和折叠策略。"
@@ -685,10 +687,11 @@ sections:
     papers:
       - title: "Neural Deformable Optimizer (NeDO)"
         url: "https://zhoujingyu.com/nedo/"
+        released: "2026-12-04"
         year: 2026
         tags: [paper, tool]
-        desc_en: "Learns an iterative solver that minimizes the implicit Euler incremental potential and uses penetration truncation to handle cloth contact, with a simulated Franka shirt-folding example and a simplified inference release."
-        desc_zh: "用学习型迭代求解器最小化隐式欧拉增量势能，以穿透截断处理布料接触，并提供 Franka 折衣仿真示例和简化推理实现。"
+        desc_en: "Learns an iterative solver that minimizes the implicit Euler incremental potential and uses penetration truncation to handle cloth contact, with a simulated Franka shirt-folding example and open-source code."
+        desc_zh: "用学习型迭代求解器最小化隐式欧拉增量势能，以穿透截断处理布料接触，并提供 Franka 折衣仿真示例和开源代码。"
 
       - title: "Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids"
         url: "https://arxiv.org/abs/1810.01566"

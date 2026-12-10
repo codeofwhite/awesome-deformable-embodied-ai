@@ -17,6 +17,7 @@ A project by iPPLab.
 
 ## 目录
 
+- [最新工作](#最新工作)
 - [仿真环境与平台](#仿真环境与平台)
 - [柔性物体操作任务](#柔性物体操作任务)
 - [柔性物体操作方法](#柔性物体操作方法)
@@ -28,6 +29,19 @@ A project by iPPLab.
 - [图例](#图例)
 
 ---
+
+## 最新工作
+
+<table>
+  <thead><tr><th>首次公开日期</th><th>工作</th></tr></thead>
+  <tbody>
+    <tr><td>2026-12-04</td><td><a href="https://zhoujingyu.com/nedo/">Neural Deformable Optimizer (NeDO)</a></td></tr>
+    <tr><td>2026-11-23</td><td><a href="https://arxiv.org/abs/2611.31577">FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator</a></td></tr>
+    <tr><td>2026-10-31</td><td><a href="https://arxiv.org/abs/2611.01190">ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding</a></td></tr>
+    <tr><td>2026-10-22</td><td><a href="https://arxiv.org/abs/2610.30988">In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations</a></td></tr>
+    <tr><td>2026-09-25</td><td><a href="https://arxiv.org/abs/2609.31452">Vision-Based 6-DoF Grasp Pose Estimation for Robot Cloth Unfolding</a></td></tr>
+  </tbody>
+</table>
 
 ## 仿真环境与平台
 
@@ -101,7 +115,7 @@ A project by iPPLab.
 - **2026-11-23** · [FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator](https://arxiv.org/abs/2611.31577) · `arXiv:2611.31577` - 基于 Newton 的接触驱动仿真器与一万件可仿真资产，在六项任务中评估双臂布料操作策略。 📄 📊
 - **2026-09-11** · [FoldNet++: a Large-Scale Synthetic Dataset for Robotic T-Shirt Folding and Unfolding](https://arxiv.org/abs/2609.12433) · `arXiv:2609.12433` - 提供覆盖六种机器人本体的 12 万条带标注 T 恤操作仿真轨迹，并评估向实机迁移。 📄 📊
 - **2026-09-09** · [RoboFolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects](https://arxiv.org/abs/2609.10243) · `arXiv:2609.10243` - 汇集超过 2,000 小时的实机数据，提供以衣物折叠为主的长时序操作标准化实机评估。 📄 📊
-- [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) - 仿真平台生成并筛选自适应衣物操作轨迹，评测双臂展平和折叠策略。 📄 📊
+- **2026-10-31** · [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) · `arXiv:2611.01190` - 仿真平台生成并筛选自适应衣物操作轨迹，评测双臂展平和折叠策略。 📄 📊
 - [DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics](https://arxiv.org/abs/2606.04206) - 面向不同材料属性的绳索等可变形线性物体操作，提供可微仿真和基准。 📄 📊 🔧
 - [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948) - 以真实测量为依据，评估仿真器和视频世界模型在刚体及柔性任务中的物理保真度。 📄 📊
 - [Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation](https://arxiv.org/abs/2409.18297) - 包含人类和机器人衣物操作示范的多模态数据集，提供抓取点预测与子任务分解基准。 📄 📊
@@ -128,7 +142,7 @@ A project by iPPLab.
 
 ## 基础仿真技术
 
-- [Neural Deformable Optimizer (NeDO)](https://zhoujingyu.com/nedo/) - 用学习型迭代求解器最小化隐式欧拉增量势能，以穿透截断处理布料接触，并提供 Franka 折衣仿真示例和简化推理实现。 📄 🔧
+- [Neural Deformable Optimizer (NeDO)](https://zhoujingyu.com/nedo/) - 用学习型迭代求解器最小化隐式欧拉增量势能，以穿透截断处理布料接触，并提供 Franka 折衣仿真示例和开源代码。 📄 🔧
 - [Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids](https://arxiv.org/abs/1810.01566) - 学习粒子动力学模型，用于刚体、柔性物体和流体等多种材料的操作控制。 📄
 - [AgentFEM Morph Lab](https://lab.haoming-luo.com/morph/) - 浏览器中的平面柔性杆形状设计工具：拖动目标或绘制曲线，探索分布式驱动。采用无接触准静态力学模型，不是机器人策略或实机测试基准。 🔧
 - **2021-06-09** · [DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://arxiv.org/abs/2106.05306) · `arXiv:2106.05306` - 支持干摩擦接触的可微布料仿真，用于参数辨识、辅助穿衣和控制。 📄 🔧

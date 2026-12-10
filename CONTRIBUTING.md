@@ -35,7 +35,7 @@ This list focuses on deformable object simulation **and manipulation for embodie
 ```
 
 3. Run `python generate.py` (requires `pip install pyyaml`)
-4. This auto-generates both `README.md` (EN) and `README.zh-CN.md` (CN)
+4. This updates both READMEs and the homepage Latest Works section. Latest Works shows the five newest papers with a verified first public date. Use `submitted` for the first arXiv submission or `released` for the first public release of other papers.
 5. Submit a Pull Request
 
 ## Tags / 标签

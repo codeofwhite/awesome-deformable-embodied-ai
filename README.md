@@ -17,6 +17,7 @@ A project by iPPLab.
 
 ## Contents
 
+- [Latest Works](#latest-works)
 - [Simulation Environments & Platforms](#simulation-environments--platforms)
 - [Deformable Object Manipulation Tasks](#deformable-object-manipulation-tasks)
 - [Deformable Object Manipulation Methods](#deformable-object-manipulation-methods)
@@ -28,6 +29,19 @@ A project by iPPLab.
 - [Legend](#legend)
 
 ---
+
+## Latest Works
+
+<table>
+  <thead><tr><th>First public release</th><th>Work</th></tr></thead>
+  <tbody>
+    <tr><td>2026-12-04</td><td><a href="https://zhoujingyu.com/nedo/">Neural Deformable Optimizer (NeDO)</a></td></tr>
+    <tr><td>2026-11-23</td><td><a href="https://arxiv.org/abs/2611.31577">FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator</a></td></tr>
+    <tr><td>2026-10-31</td><td><a href="https://arxiv.org/abs/2611.01190">ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding</a></td></tr>
+    <tr><td>2026-10-22</td><td><a href="https://arxiv.org/abs/2610.30988">In-Context Learning World Models for Robot Dual-Arm Manipulation of Soft Garment with Partial Observations</a></td></tr>
+    <tr><td>2026-09-25</td><td><a href="https://arxiv.org/abs/2609.31452">Vision-Based 6-DoF Grasp Pose Estimation for Robot Cloth Unfolding</a></td></tr>
+  </tbody>
+</table>
 
 ## Simulation Environments & Platforms
 
@@ -101,7 +115,7 @@ A project by iPPLab.
 - **2026-11-23** · [FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator](https://arxiv.org/abs/2611.31577) · `arXiv:2611.31577` - Evaluates bimanual fabric policies on six tasks with a contact-driven Newton simulator and 10,000 simulation-ready assets. 📄 📊
 - **2026-09-11** · [FoldNet++: a Large-Scale Synthetic Dataset for Robotic T-Shirt Folding and Unfolding](https://arxiv.org/abs/2609.12433) · `arXiv:2609.12433` - Provides 120,000 annotated synthetic T-shirt manipulation episodes across six robot embodiments and evaluates transfer to real robots. 📄 📊
 - **2026-09-09** · [RoboFolDeX: A Physical-World Benchmark for Long-Horizon Robotic Manipulation of Deformable Objects](https://arxiv.org/abs/2609.10243) · `arXiv:2609.10243` - Pairs over 2,000 hours of real-robot data with standardized physical evaluation for long-horizon manipulation centered on garment folding. 📄 📊
-- [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) - Simulation platform that generates and filters adaptive garment manipulation trajectories and evaluates closed-loop policies. 📄 📊
+- **2026-10-31** · [ClothDojo: Learned Data Generation and Benchmarking for Bimanual Garment Flattening and Folding](https://arxiv.org/abs/2611.01190) · `arXiv:2611.01190` - Simulation platform that generates and filters adaptive garment manipulation trajectories and evaluates closed-loop policies. 📄 📊
 - [DLO-Lab: Benchmarking Deformable Linear Object Manipulations with Differentiable Physics](https://arxiv.org/abs/2606.04206) - Differentiable simulation and benchmark for manipulating deformable linear objects with varied material properties. 📄 📊 🔧
 - [GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models](https://arxiv.org/abs/2608.05948) - Measurement-grounded benchmark comparing physical fidelity of simulators and video world models across rigid and deformable tasks. 📄 📊
 - [Flat'n'Fold: A Diverse Multi-Modal Dataset for Garment Perception and Manipulation](https://arxiv.org/abs/2409.18297) - Multimodal human and robot garment demonstrations with benchmarks for grasp-point prediction and subtask decomposition. 📄 📊
@@ -128,7 +142,7 @@ A project by iPPLab.
 
 ## Foundational Simulation Techniques
 
-- [Neural Deformable Optimizer (NeDO)](https://zhoujingyu.com/nedo/) - Learns an iterative solver that minimizes the implicit Euler incremental potential and uses penetration truncation to handle cloth contact, with a simulated Franka shirt-folding example and a simplified inference release. 📄 🔧
+- [Neural Deformable Optimizer (NeDO)](https://zhoujingyu.com/nedo/) - Learns an iterative solver that minimizes the implicit Euler incremental potential and uses penetration truncation to handle cloth contact, with a simulated Franka shirt-folding example and open-source code. 📄 🔧
 - [Learning Particle Dynamics for Manipulating Rigid Bodies, Deformable Objects, and Fluids](https://arxiv.org/abs/1810.01566) - Learns particle-based dynamics models for control across rigid, deformable, and fluid materials. 📄
 - [AgentFEM Morph Lab](https://lab.haoming-luo.com/morph/) - Browser-based planar soft-rod shape design: drag a target or draw a curve to explore distributed actuation with a quasistatic, contact-free mechanical model; not a robot-policy or hardware benchmark. 🔧
 - **2021-06-09** · [DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact](https://arxiv.org/abs/2106.05306) · `arXiv:2106.05306` - Differentiable cloth simulation with dry frictional contact for parameter identification, assisted dressing, and control. 📄 🔧

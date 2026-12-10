@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate README.md (English) and README.zh-CN.md (Chinese) from papers.yml.
+Generate the bilingual READMEs and the homepage latest works from papers.yml.
 
 Usage:
     pip install pyyaml
@@ -8,9 +8,12 @@ Usage:
 """
 
 import re
-import yaml
+from html import escape
 from pathlib import Path
 
+import yaml
+
+LATEST_WORKS_COUNT = 5
 TAG_EMOJI = {
     "paper": "📄",
     "tool": "🔧",
@@ -63,7 +66,18 @@ def render_section(section: dict, lang: str) -> str:
     return "\n".join(lines)
 
 
-def generate(data: dict, lang: str, output_path: Path):
+def latest_works(sections: list[dict]) -> list[tuple[str, dict]]:
+    dated = [
+        (date, paper)
+        for section in sections
+        for paper in section["papers"]
+        if "paper" in paper["tags"]
+        if (date := paper.get("submitted") or paper.get("released"))
+    ]
+    return sorted(dated, key=lambda entry: entry[0], reverse=True)[:LATEST_WORKS_COUNT]
+
+
+def generate(data: dict, latest: list[tuple[str, dict]], lang: str, output_path: Path):
     """Generate a full README file."""
     meta = data["meta"]
     title = meta[f"title_{lang}"]
@@ -95,8 +109,10 @@ def generate(data: dict, lang: str, output_path: Path):
     # Table of Contents
     toc_label = "Contents" if lang == "en" else "目录"
     legend_title = "Legend" if lang == "en" else "图例"
+    latest_title = "Latest Works" if lang == "en" else "最新工作"
     lines.append(f"## {toc_label}")
     lines.append("")
+    lines.append(f"- [{latest_title}](#{github_anchor(latest_title)})")
     for section in data["sections"]:
         stitle = section[f"title_{lang}"]
         anchor = github_anchor(stitle)
@@ -105,6 +121,21 @@ def generate(data: dict, lang: str, output_path: Path):
     lines.append("")
     lines.append("---")
     lines.append("")
+
+    date_label = "First public release" if lang == "en" else "首次公开日期"
+    work_label = "Work" if lang == "en" else "工作"
+    lines.extend([
+        f"## {latest_title}",
+        "",
+        "<table>",
+        f"  <thead><tr><th>{date_label}</th><th>{work_label}</th></tr></thead>",
+        "  <tbody>",
+    ])
+    for date, paper in latest:
+        title = escape(paper["title"])
+        url = escape(paper["url"], quote=True)
+        lines.append(f'    <tr><td>{date}</td><td><a href="{url}">{title}</a></td></tr>')
+    lines.extend(["  </tbody>", "</table>", ""])
 
     # Sections
     for section in data["sections"]:
@@ -171,13 +202,41 @@ def generate(data: dict, lang: str, output_path: Path):
     print(f"Generated: {output_path}")
 
 
+def update_homepage(path: Path, latest: list[tuple[str, dict]]):
+    page = path.read_text(encoding="utf-8")
+    start = "        <!-- BEGIN GENERATED LATEST WORKS -->"
+    end = "        <!-- END GENERATED LATEST WORKS -->"
+    before, generated = page.split(start)
+    _, after = generated.split(end)
+    lines = [start]
+    for date, paper in latest:
+        title = escape(paper["title"])
+        url = escape(paper["url"], quote=True)
+        description = escape(paper["desc_en"])
+        lines.extend([
+            "        <li>",
+            f'          <a href="{url}">',
+            f'            <span class="entry-title"><strong>{title}</strong></span>',
+            f"            <span>{description}</span>",
+            f'            <span class="entry-meta"><time datetime="{date}">{date}</time></span>',
+            "          </a>",
+            "        </li>",
+        ])
+    lines.append(end)
+    updated = before + "\n".join(lines) + after
+    path.write_text(updated, encoding="utf-8")
+    print(f"Updated: {path}")
+
+
 def main():
     root = Path(__file__).parent
     with open(root / "papers.yml", "r", encoding="utf-8") as f:
         data = yaml.safe_load(f)
 
-    generate(data, "en", root / "README.md")
-    generate(data, "zh", root / "README.zh-CN.md")
+    latest = latest_works(data["sections"])
+    generate(data, latest, "en", root / "README.md")
+    generate(data, latest, "zh", root / "README.zh-CN.md")
+    update_homepage(root / "index.html", latest)
     print("Done!")
 
 
